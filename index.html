@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title> I am Vasudev Joshi </title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #fceabb, #f8b500);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.7);
+      color: #fff;
+      padding: 1rem 2rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    nav {
+      margin-top: 0.5rem;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 1rem;
+      background: linear-gradient(45deg, #ffecd2, #fcb69f);
+    }
+
+    .hero img {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid #fff;
+      box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .hero h2 {
+      margin-top: 1rem;
+      font-size: 2rem;
+      color: #444;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #555;
+      text-align: center;
+      max-width: 600px;
+    }
+
+    section {
+      padding: 2rem;
+      background: #fff;
+      margin: 2rem auto;
+      border-radius: 10px;
+      max-width: 900px;
+      box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    section h3 {
+      text-align: center;
+      margin-bottom: 1rem;
+      color: #222;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+
+    .project {
+      background: #f0f0f0;
+      padding: 1rem;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .project img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 0.5rem;
+    }
+
+    .portfolio-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .portfolio-links a {
+      background: #f8b500;
+      color: #fff;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+
+    .portfolio-links a:hover {
+      background: #cf8c00;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: rgba(0, 0, 0, 0.8);
+      color: #fff;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Vasudev Portfolio</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src= "WhatsApp Image 2025-08-10 at 10.25.29_4047bccc.jpg" alt="Vasudev" />
+    <h2>Hello, I'm Vasudev</h2>
+    <p>
+      A passionate learner exploring Data Science, Python, and Web
+      Development. I love building creative projects and solving real-world
+      problems through code.
+    </p>
+  </section>
+
+  <section id="about">
+    <h3>About Me</h3>
+    <p>
+      I am currently learning advanced Python and Data Science, and also
+      working on exciting real-world projects like Netflix Data Analysis. I
+      aim to become fluent in English, master programming concepts, and dive
+      deep into AI & Machine Learning.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h3>My Projects</h3>
+    <div class="projects">
+      <div class="project">
+        <!-- <img src="project1.jpg" alt="Project 1" /> -->
+        <h4>Netflix Data Analysis</h4>
+        <p>Analyzed 9,000+ movies to extract business insights using Python and Pandas.</p>
+      </div>
+
+      <div class="project">
+        <!-- <img src="project2.jpg" alt="Project 2" /> -->
+        <h4>Portfolio Website</h4>
+        <p>This colorful personal portfolio built using HTML and CSS.</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top: 2rem; text-align:center;">My GitLab Projects</h3>
+    <div class="portfolio-links">
+      <a href="https://gitlab.com/joshivashu097/vasudev-bolgs" target="_blank">Vasudev Blogs</a>
+      <a href="https://gitlab.com/joshivashu097/vasudev-fitness" target="_blank">Vasudev Fitness</a>
+      <a href="https://gitlab.com/joshivashu097/vasudev-portfolio" target="_blank">Vasudev Portfolio</a>
+      <a href="https://gitlab.com/joshivashu097/vasudev-resturent" target="_blank">Vasudev Restaurant</a>
+      <a href="https://gitlab.com/joshivashu097/vasudev-school" target="_blank">Vasudev School</a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h3>Contact Me</h3>
+    <!-- <p>Instagram: <a href="mailto:vasudev@example.com">vasudev@example.com</a></p> -->
+    <p>LinkedIn: <a href="#">https://www.linkedin.com/in/vasudev-joshi-3782822a3</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Vasudev. All rights reserved.</p>
+  </footer>
+</body>
+</html>
